@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.icns binary
+# Preserve upstream bytes and whitespace in vendored files.
+v2/qr/** -text -whitespace
+v2/Node-*-LICENSE.txt -text -whitespace
+model/LICENSE -text -whitespace
+model/NOTICE -text -whitespace
+model/DanKS/NOTICE -text -whitespace
+LICENSE -text

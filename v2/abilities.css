@@ -1,0 +1,88 @@
+
+#ability-profile{max-width:1260px;--hair:#dbe1d6;--white:#fffefa;--accent:#1c654f;overflow-wrap:anywhere}
+#ability-profile h1,#ability-profile h2,#ability-profile h3,#ability-profile p{margin:0}
+#ability-profile h1{font-size:26px;letter-spacing:.5px}
+#ability-profile h2{font-size:21px}
+#ability-profile h3{font-size:16px}
+.ability-line,.ability-summary,.ability-tools,.ability-controls,.ability-tile-title,.ability-tile-title>b,.ability-score,.ability-analysis>div,.ability-insight>div{display:flex;align-items:center;gap:12px}
+.ability-line,.ability-tools,.ability-tile-title,.ability-score,.ability-analysis>div,.ability-insight>div{justify-content:space-between}
+.ability-ranges{display:flex;gap:3px;background:#e8ece3;padding:4px;border-radius:10px}
+.ability-ranges button{font-size:13px;color:#53675c;min-height:32px;padding:4px 14px;border-radius:7px}
+.ability-ranges .on,.ability-ranges button:hover{color:var(--green);background:var(--white);font-weight:650;box-shadow:0 2px 5px #163e2810}
+.ability-summary{font-size:13px;color:#566e64;margin:6px 0 18px;flex-wrap:wrap;gap:4px 20px}
+.ability-summary b{font-size:15px;color:var(--accent)}
+.ability-tools{background:#155843;color:#fffef5;padding:17px 21px;border-radius:15px;gap:14px;flex-wrap:wrap}
+.ability-tools p{font-size:13px;color:#d9eeec;line-height:1.6;padding-top:4px}
+.ability-controls{flex-wrap:wrap;gap:8px}
+.ability-tools select{border:1px solid #ffffff45;background:#194d3d;color:#fffef9;padding:7px 9px;min-height:38px;border-radius:8px;font:inherit;font-size:13px}
+.ability-tools .green{background:#ffdb91;color:#4a3911;min-height:38px;font-size:14px;padding-inline:16px}
+.ability-tools .green:hover{background:#ffecbd}
+.ability-caption{margin:22px 0 10px;flex-wrap:wrap;gap:4px}
+.ability-caption span,.ability-empty,.ability-info,.ability-row p,.ability-analysis small,.ability-insight small{color:var(--muted);font-size:13px;line-height:1.65}
+.ability-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.ability-tile{display:block;white-space:normal;background:var(--white);border:1px solid var(--hair);border-radius:13px;text-align:left;padding:14px 14px 15px;line-height:1.45;font-variant-numeric:tabular-nums}
+.ability-tile.selected{background:#e6f1e7;border-color:#28715a;box-shadow:inset 0 0 0 1px #28715a}
+.ability-tile:hover{border-color:#58917c}
+.ability-tile-title,.ability-tile-title>b{gap:7px}
+.ability-tile-title i{font-size:11px;color:#76887a;font-style:normal;letter-spacing:.03em;font-weight:550}
+.ability-tile-title small{font-size:11px;color:var(--green);padding:2px 5px;border-radius:5px;background:#d8e9de}
+.ability-score{margin:8px 0 0;align-items:baseline;gap:4px;flex-wrap:wrap}
+.ability-score strong{font-size:26px;letter-spacing:-.025em;color:#163f33}
+.ability-score small,.ability-indicator{font-size:12px;color:#526d62}
+.ability-indicator{display:block;line-height:1.5;min-height:1.5em}
+.ability-bar{display:block;height:4px;border-radius:4px;margin-top:12px;background:#e3e8df;overflow:hidden}
+.ability-bar i{display:block;height:100%;border-radius:4px;background:#46977b}
+.ability-detail{margin-top:16px;scroll-margin-top:12px;background:var(--white);border:1px solid var(--hair);padding:19px 22px 21px;border-radius:16px}
+.ability-columns{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:4%}
+.ability-columns h3{padding:19px 0 9px;border-bottom:1px solid var(--hair)}
+.ability-columns h3 small{font-size:12px;color:#657c72;font-weight:450;margin-left:8px}
+.ability-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;padding:12px 0;font-size:14px;border-bottom:1px solid #ebeee8}
+.ability-row p{padding:4px 0 0}
+.ability-value{font-size:13px;color:#65776c;text-align:right;font-variant-numeric:tabular-nums}
+.ability-value b{font-size:17px;color:#1f5143}
+.ability-value small,.ability-delta{display:block;font-size:12px;margin-top:4px}
+.ability-columns aside{align-self:start;padding-top:12px}
+.ability-hint{padding:14px 16px;color:#705227;background:#fbf2dc;border-radius:11px;font-size:14px}
+.ability-hint p{line-height:1.65;padding:4px 0}
+.ability-hint button{margin:3px 17px 0 0;font-size:13px}
+.ability-case{display:block;text-align:left;width:100%;padding:11px 0;border-bottom:1px solid #ecece5;white-space:normal}
+.ability-case span{display:flex;align-items:center;gap:4px;font-size:13px;line-height:1.65}
+.ability-case span:first-child{color:var(--green)}
+.ability-case:hover b{text-decoration:underline}
+.ability-case span+span{color:#455d51;margin-top:2px}
+#ability-profile details{padding-top:10px}
+#ability-profile summary,.ability-preview summary{color:var(--accent,#1c654f);cursor:pointer;font-weight:600;font-size:13px}
+#ability-profile .ability-empty,.ability-info p{padding-top:10px}
+.ability-analysis,.ability-insight{margin-top:12px;padding:15px 19px;border:1px solid #c9ded2;border-radius:13px;background:#eff6ef;line-height:1.8;font-size:14px}
+.ability-analysis>div,.ability-insight>div{flex-wrap:wrap;gap:4px}
+.ability-insight p,.ability-analysis p{white-space:pre-wrap;padding:5px 0 0}
+.ability-analysis h4{margin:11px 0 0}
+.ability-error,.ability-running{color:#9d3825;font-size:14px;padding:12px 0 0}
+.ability-running{color:#196448}
+.ability-preview pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:40vh;overflow:auto;line-height:1.65;font:13px/1.65 system-ui}
+@media(max-width:1140px){
+ .ability-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ability-tile{padding:11px 13px}
+ .ability-score{margin:2px 0}
+ .ability-bar{margin-top:7px}
+}
+@media(max-width:780px){
+ #ability-profile{padding:18px 13px 48px}
+ .ability-top{flex-wrap:wrap;gap:9px}
+ #ability-profile h1{font-size:22px}
+ .ability-summary{margin-top:10px}
+ .ability-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .ability-ranges button{padding:3px 10px}
+ .ability-controls{gap:7px}
+ .ability-tools{padding:14px}
+ .ability-columns{display:block}
+ .ability-detail{padding:14px}
+ .ability-score strong{font-size:23px}
+ .ability-row{gap:10px}
+ .ability-analysis,.ability-insight{padding:11px 13px}
+}
+
+
+.ability-breakdown{display:flex;flex-wrap:wrap;gap:6px;padding-top:12px}
+.ability-breakdown span{font-size:13px;padding:6px 9px;border-radius:7px;background:#edf4eb;color:#285948}
+.ability-breakdown b{margin-left:5px;font-variant-numeric:tabular-nums}

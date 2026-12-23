@@ -1,0 +1,43 @@
+name: Build and verify macOS app
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  macos-arm64:
+    runs-on: macos-15
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+          architecture: arm64
+      - name: Check the source and run offline tests
+        run: |
+          python3.11 -B scripts/version.py
+          python3.11 -B scripts/audit_release.py
+          python3.11 -B -m unittest discover -s tests -p 'test_*.py'
+          GD_TEST_NATIVE_HTTP=1 node --test tests/*.test.js v2/tests/*.test.js
+      - name: Build from locked dependencies
+        run: bash scripts/build-mac.sh
+      - name: Verify signing and offline inference
+        run: |
+          python3.11 -B scripts/verify-mac.py v2/dist/*-Mac.zip
+          cd v2/dist
+          shasum -a 256 *-Mac.zip > SHA256SUMS
+      - name: Save build for manual review
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: macOS-arm64
+          compression-level: 0
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            v2/dist/*-Mac.zip
+            v2/dist/SHA256SUMS

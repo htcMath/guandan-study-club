@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <title>掼蛋研习社</title>
+  <defs>
+    <linearGradient id="jade" x2="0.45" y2="1">
+      <stop stop-color="#247d67"/>
+      <stop offset=".65" stop-color="#0a594c"/>
+      <stop offset="1" stop-color="#103f39"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".28" y2="1">
+      <stop stop-color="#fffef5"/>
+      <stop offset="1" stop-color="#ffeabd"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="35" width="456" height="456" rx="112" fill="#062722" opacity=".18"/>
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="url(#jade)"/>
+  <rect x="40" y="40" width="432" height="432" rx="102" stroke="#97cbae" stroke-opacity=".6" stroke-width="3" fill="none"/>
+  <path d="M67 366Q102 322 164 363T275 357T445 345M67 388Q102 344 164 385T275 379T445 367M81 411Q114 372 164 405T275 400T431 386"
+        fill="none" stroke="#9ac1a7" stroke-width="4" opacity=".35"/>
+  <g transform="rotate(-16 203 249)">
+    <rect x="107" y="112" width="204" height="293" rx="29" fill="#052d29" opacity=".4"/>
+    <rect x="107" y="102" width="204" height="293" rx="29" fill="#ffc973"/>
+    <rect x="121" y="116" width="176" height="265" rx="17" fill="#206457"/>
+    <path fill="#ffda8f" d="M158 134l21 26-21 26-21-26zM158 206l21 26-21 26-21-26z"/>
+  </g>
+  <g transform="rotate(12 304 266)">
+    <rect x="191" y="123" width="218" height="301" rx="32" fill="#052d29" opacity=".4"/>
+    <rect x="191" y="111" width="218" height="301" rx="32" fill="url(#paper)"/>
+    <path d="M300 324C281 304 231 273 231 232C231 188 284 180 300 216C316 180 369 188 369 232C369 273 319 304 300 324Z" fill="#d84737"/>
+    <path d="M228 168C192 144 220 130 228 143C236 130 264 144 228 168ZM372 355C408 379 380 393 372 380C364 393 336 379 372 355Z" fill="#b5392d"/>
+  </g>
+  <path d="M358 59Q362 95 392 99Q362 103 358 139Q354 103 324 99Q354 95 358 59Z" fill="#fff4b3"/>
+</svg>
